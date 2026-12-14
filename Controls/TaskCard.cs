@@ -60,5 +60,7 @@ namespace TodoListApp.Controls
             BackColor = TaskData.IsCompleted ? Color.WhiteSmoke :
             Color.White;
         }
+
+        
     }
 }

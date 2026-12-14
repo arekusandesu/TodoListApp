@@ -49,7 +49,7 @@
             // 
             lblDescription.AutoSize = true;
             lblDescription.ForeColor = SystemColors.GrayText;
-            lblDescription.Location = new Point(261, 24);
+            lblDescription.Location = new Point(207, 28);
             lblDescription.Name = "lblDescription";
             lblDescription.Size = new Size(50, 20);
             lblDescription.TabIndex = 1;
@@ -88,7 +88,7 @@
             lblDueDate.AutoSize = true;
             lblDueDate.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 204);
             lblDueDate.ForeColor = Color.DarkBlue;
-            lblDueDate.Location = new Point(261, 51);
+            lblDueDate.Location = new Point(207, 55);
             lblDueDate.Name = "lblDueDate";
             lblDueDate.Size = new Size(50, 20);
             lblDueDate.TabIndex = 5;
